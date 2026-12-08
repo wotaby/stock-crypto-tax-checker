@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>株・配当・暗号資産 確定申告防衛チェッカー</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>株・配当・暗号資産「20万円ルール＆扶養外れ・総合/分離課税」確定申告防衛チェッカー</h1>
+<label>属性<select id="attr"><option value="student">大学生・被扶養者（19〜22歳）</option><option value="dependent">一般被扶養者</option><option value="employee">会社員・給与所得者</option><option value="free">フリーランス・その他</option></select></label>
+<label>給与収入（円・バイト代/年収）<input id="salary" type="number" value="1000000"></label>
+<label>その他の副業雑所得（円）<input id="misc" type="number" value="0"></label>
+<label>特定口座(源泉あり)の譲渡損益（円・損失はマイナス）<input id="stockGain" type="number" value="0"></label>
+<label>国内株の配当金（円・特定口座源泉あり）<input id="divDomestic" type="number" value="100000"></label>
+<label>外国株・投信分配金（円・配当控除の対象外）<input id="divOther" type="number" value="0"></label>
+<label>暗号資産の年間利益（円・損失はマイナス）<input id="crypto" type="number" value="0"></label>
+<label><input id="refund" type="checkbox"> 他の理由で還付申告をする予定（医療費控除・ふるさと納税等）</label>
+<label><input id="nationalHealth" type="checkbox"> 国民健康保険加入世帯</label>
+<label>親の所得税率（%）<span class="tag">参考目安（2026年12月時点）</span><input id="parentIncomeRatePct" type="number" value="20"></label>
+<label>親の住民税率（%）<span class="tag">参考目安（2026年12月時点）</span><input id="parentResidentRatePct" type="number" value="10"></label>
+<label>本人の基礎控除（円・手入力可）<span class="tag">参考目安（2026年12月時点）</span><input id="basicDeduction" type="number" value="1040000"></label>
+<label>扶養控除の所得上限（円）<span class="tag">参考目安（2026年12月時点）</span><input id="fuyoLimit" type="number" value="620000"></label>
+<label>特定親族特別控除の所得上限（円）<span class="tag">参考目安（2026年12月時点）</span><input id="tokuteiLimit" type="number" value="1230000"></label>
+<div id="result" aria-live="polite"></div>
+<button id="copy">確認チェックリストをコピー</button>
+<p class="disc">※本ツールは概算シミュレーションであり、税務相談に代わるものではありません。国保料・自治体ごとの住民税非課税基準・配偶者控除等の個別要件は、税務署・市区町村・税理士へご確認ください。税率・控除額は参考目安で、上書き可能です。</p>
+</body><script src="app.js"></script></html>
